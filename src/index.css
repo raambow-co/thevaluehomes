@@ -346,10 +346,30 @@ body {
   transform: scale(0.98);
 }
 
+.notify-btn:disabled {
+  opacity: 0.72;
+  cursor: wait;
+}
+
+.spin-icon {
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
 .notify-error {
   margin: 5px 0 0;
   font-size: 11.5px;
   color: #c93b2b;
+}
+
+.notify-error a {
+  color: var(--terracotta);
+  text-decoration: underline;
 }
 
 .notify-success {
