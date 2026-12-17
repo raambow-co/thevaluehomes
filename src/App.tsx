@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { ArrowRight, MessageSquare } from 'lucide-react';
 import { BrickByBrickCanvas } from './components/BrickByBrickCanvas';
 import { NotifyForm } from './components/NotifyForm';
 import { ContactUsPage } from './components/ContactUsPage';
@@ -80,19 +81,20 @@ export const App: React.FC = () => {
             </div>
           </section>
 
-          {/* Minimal Launch Notification + Quick Contact Link */}
-          <section className="notify-section" aria-label="Launch notification">
-            <NotifyForm />
-            <p className="quick-contact-prompt">
-              Have a project in mind?{' '}
+          {/* Centered Prominent Contact Us Button + Launch Notification */}
+          <section className="notify-section" aria-label="Contact and launch notification">
+            <div className="center-cta-wrap">
               <button
                 type="button"
-                className="quick-contact-link"
+                className="hero-contact-btn"
                 onClick={() => setActiveView('contact')}
               >
-                Send us an enquiry →
+                <MessageSquare size={15} strokeWidth={2.2} />
+                <span>Contact Us</span>
+                <ArrowRight size={15} strokeWidth={2.2} />
               </button>
-            </p>
+            </div>
+            <NotifyForm />
           </section>
         </main>
       ) : (

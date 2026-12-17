@@ -885,3 +885,39 @@ body {
     padding: 20px 16px;
   }
 }
+
+/* Centered Prominent Contact Us Button */
+.center-cta-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.hero-contact-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 999px;
+  background: var(--terracotta);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(213, 91, 43, 0.28);
+  transition: background-color 0.2s ease, transform 0.18s ease, box-shadow 0.2s ease;
+}
+
+.hero-contact-btn:hover {
+  background: var(--espresso);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(84, 57, 41, 0.24);
+}
+
+.hero-contact-btn:active {
+  transform: scale(0.98);
+}
